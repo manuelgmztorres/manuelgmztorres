@@ -4,7 +4,7 @@
 
 <p>He trabajado en el desarrollo de aplicaciones web, tanto en el backend, con APIs y bases de datos, como en el frontend, con interfaces para escritorio y celular, mapas interactivos y visualizaciones.</p>
 
-<img src="assets/divider.svg?v=2" alt="" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <h2>Herramientas técnicas</h2>
 
@@ -15,7 +15,7 @@
   <img src="https://skillicons.dev/icons?i=c,py,java,js,ts,html,css&theme=dark&perline=10" alt="c, py, java, js, ts, html, css" />
 </p>
 <p>
-  <img src="assets/tags-lenguajes.svg?v=2" alt="" />
+  <img src="assets/tags-lenguajes-2.svg" alt="" />
 </p>
 
 <p><b>Frontend y móvil</b></p>
@@ -23,7 +23,7 @@
   <img src="https://skillicons.dev/icons?i=react,vite,threejs,androidstudio&theme=dark&perline=10" alt="react, vite, threejs, androidstudio" />
 </p>
 <p>
-  <img src="assets/tags-frontend.svg?v=2" alt="" />
+  <img src="assets/tags-frontend-2.svg" alt="" />
 </p>
 
 <p><b>Backend y datos</b></p>
@@ -31,7 +31,7 @@
   <img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,mysql&theme=dark&perline=10" alt="fastapi, postgres, supabase, mysql" />
 </p>
 <p>
-  <img src="assets/tags-backend.svg?v=2" alt="" />
+  <img src="assets/tags-backend-2.svg" alt="" />
 </p>
 
 <p><b>Entorno y control de versiones</b></p>
@@ -39,18 +39,18 @@
   <img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark&perline=10" alt="linux, git, github, vscode" />
 </p>
 <p>
-  <img src="assets/tags-herramientas.svg?v=2" alt="" />
+  <img src="assets/tags-herramientas-2.svg" alt="" />
 </p>
 
 <p><b>Desarrollo mediante agentes de IA</b></p>
 <p>
-  <img src="assets/icons-agentes.svg?v=2" alt="Claude, Antigravity, Codex" />
+  <img src="assets/icons-agentes-2.svg" alt="Claude, Antigravity, Codex" />
 </p>
 <p>
-  <img src="assets/tags-agentes.svg?v=2" alt="" />
+  <img src="assets/tags-agentes-2.svg" alt="" />
 </p>
 
-<img src="assets/divider.svg?v=2" alt="" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <h2>Proyectos destacados</h2>
 
