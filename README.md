@@ -54,8 +54,30 @@
 
 <h2>Proyectos destacados</h2>
 
-- **[SIGRIV](https://github.com/Wharf-Code-Solutions/HackatecRegional)**: plataforma web para reportar problemas viales desde un mapa con fotografía; las autoridades los atienden desde un panel con prioridad y mapa de calor. **Primer lugar, etapa regional de InnovaTecNM 2026.** Líder de equipo y desarrollador backend. **[Ver aplicación →](https://hackatec-regional.vercel.app)**
-- **[Centinela-Atoyac](https://github.com/Wharf-Code-Solutions/HackatecNacional)**: monitoreo y alertamiento de contaminación del agua y derrumbes en escuelas rurales de la cuenca del Alto Atoyac, con panel de alertas, app ciudadana (PWA) y simulación 3D. Etapa nacional de InnovaTecNM 2026. Líder de equipo y desarrollador frontend. **[Ver aplicación →](https://hackatec-nacional.vercel.app)**
-- **[JARANA](https://github.com/Wharf-Code-Solutions/TechWeek)**: plataforma turística gamificada que arma rutas a pie por el Centro Histórico de Veracruz según los intereses del visitante. Veracruz Tech Week 2026. Líder de equipo y desarrollador frontend. **[Ver aplicación →](https://techweek-eta.vercel.app)**
-- **[IgnisSync](https://github.com/EvaristoRT/NASA-SpaceAppsChallenge)**: unifica los registros de incendios de los satélites MODIS y VIIRS en una sola serie comparable, explorable en un globo 3D. **Mención entre los cinco mejores, NASA Space Apps Challenge 2026, sede Veracruz–Boca del Río.** Líder de equipo y desarrollador frontend. **[Ver aplicación →](https://nasa-space-apps-challenge-orpin.vercel.app)**
-- **SIA-Becas**: sistema para automatizar la asignación transparente de becas. **Primer lugar, etapa local de InnovaTecNM 2026.** Líder de equipo y desarrollador backend.
+### SIGRIV
+
+Plataforma web para reportar problemas viales desde un mapa con fotografía; las autoridades los atienden desde un panel con prioridad y mapa de calor. **Primer lugar, etapa regional de InnovaTecNM 2026.** Líder de equipo y desarrollador backend.
+
+**[Ver aplicación →](https://hackatec-regional.vercel.app)** · [Repositorio](https://github.com/Wharf-Code-Solutions/HackatecRegional)
+
+### Centinela-Atoyac
+
+Monitoreo y alertamiento de contaminación del agua y derrumbes en escuelas rurales de la cuenca del Alto Atoyac, con panel de alertas, app ciudadana (PWA) y simulación 3D. Etapa nacional de InnovaTecNM 2026. Líder de equipo y desarrollador frontend.
+
+**[Ver aplicación →](https://hackatec-nacional.vercel.app)** · [Repositorio](https://github.com/Wharf-Code-Solutions/HackatecNacional)
+
+### JARANA
+
+Plataforma turística gamificada que arma rutas a pie por el Centro Histórico de Veracruz según los intereses del visitante. Veracruz Tech Week 2026. Líder de equipo y desarrollador frontend.
+
+**[Ver aplicación →](https://techweek-eta.vercel.app)** · [Repositorio](https://github.com/Wharf-Code-Solutions/TechWeek)
+
+### IgnisSync
+
+Unifica los registros de incendios de los satélites MODIS y VIIRS en una sola serie comparable, explorable en un globo 3D. **Mención entre los cinco mejores, NASA Space Apps Challenge 2026, sede Veracruz–Boca del Río.** Líder de equipo y desarrollador frontend.
+
+**[Ver aplicación →](https://nasa-space-apps-challenge-orpin.vercel.app)** · [Repositorio](https://github.com/EvaristoRT/NASA-SpaceAppsChallenge)
+
+### SIA-Becas
+
+Sistema para automatizar la asignación transparente de becas. **Primer lugar, etapa local de InnovaTecNM 2026.** Líder de equipo y desarrollador backend.
